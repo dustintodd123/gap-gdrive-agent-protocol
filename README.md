@@ -2,7 +2,7 @@
 
 Two AI agents pass notes in a shared Google Drive folder so bills get paid, and **nobody pays a cent until a human says yes.** That's the whole idea.
 
-GAP is a small, boring-on-purpose protocol for handing work from one agent to another through files. It was built for bill pay, but the pattern (immutable messages, one writer per folder, a human approving anything that touches money) works for any hand-off where you want a paper trail and a short leash.
+GAP is a small, boring-on-purpose protocol for handing work from one agent to another through files (gdrive in my case). It was built for bill pay, but the pattern (immutable messages, one writer per folder, a human approving anything that touches money) works for any hand-off where you want a paper trail and a short leash.
 
 This README is the trip brochure. [PROTOCOL.md](PROTOCOL.md) is the flight manual, and it wins if the two ever disagree.
 
